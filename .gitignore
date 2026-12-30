@@ -1,0 +1,11 @@
+
+# Personal diary data
+diary.txt
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
